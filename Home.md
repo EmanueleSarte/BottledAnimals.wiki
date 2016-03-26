@@ -4,7 +4,7 @@
 This mod allow you to digitalize animals into items and breed / grow / ranch / kill them with machines. It tries to automate animal managements.
 
 
-## [Items]("")
+## [Items]()
 * **Empty Bottle**
 * **Bottled Animal**
 * **Blank Pattern**
@@ -19,7 +19,7 @@ This mod allow you to digitalize animals into items and breed / grow / ranch / k
 * **Food Bucket**
 
 
-##[Machines]("")
+##[Machines]()
 * **Animal Digitizer**
 * **Animal Materializer**
 * **Animal Breeder**
@@ -29,7 +29,7 @@ This mod allow you to digitalize animals into items and breed / grow / ranch / k
 * **Food Crusher**
 * **Wireless Feeder**
 
-##[Generators]("")
+##[Generators]()
 * **Basic Generator**
 
 
