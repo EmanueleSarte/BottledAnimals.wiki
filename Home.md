@@ -1,6 +1,6 @@
 # **BottledAnimals Wiki [WIP]**
 
-![](http://i.imgur.com/2l06lWm.png)
+![](http://i.imgur.com/rruEXVF.png)
 This mod allow you to digitalize animals into items and breed / grow / ranch / kill them with machines. It tries to automate animal managements.
 
 **Original Post on [minecraftforum.net](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2638701-new-bottled-animals-manage-your-animals-like-items#c2)**
