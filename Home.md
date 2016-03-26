@@ -23,7 +23,7 @@ This mod allow you to digitalize animals into items and breed / grow / ranch / k
 * **Animal Digitizer**
 * **Animal Materializer**
 * **Animal Breeder**
-* **Growth Accelerator**
+* **[Growth Accelerator](https://github.com/Ermans/BottledAnimals/wiki/Growth-Accelerator)**
 * **Drop Extractor**
 * **Animal Rancher**
 * **Food Crusher**
