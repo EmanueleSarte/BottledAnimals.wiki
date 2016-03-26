@@ -5,7 +5,7 @@ This mod allow you to digitalize animals into items and breed / grow / ranch / k
 
 
 ## Items
-* **Empty Bottle**
+* **[Empty Bottle](https://github.com/Ermans/BottledAnimals/wiki/Empty-Bottle)**
 * **Bottled Animal**
 * **Blank Pattern**
 * **Digitalized Animal**
@@ -31,5 +31,4 @@ This mod allow you to digitalize animals into items and breed / grow / ranch / k
 
 ##Generators
 * **[Basic Generator](https://github.com/Ermans/BottledAnimals/wiki/Basic-Generator)**
-
 
