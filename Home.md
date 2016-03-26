@@ -19,7 +19,7 @@ This mod allow you to digitalize animals into items and breed / grow / ranch / k
 * **Food Bucket**
 
 
-##Machines
+## Machines
 * **Animal Digitizer**
 * **Animal Materializer**
 * **Animal Breeder**
